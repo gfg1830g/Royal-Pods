@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Royal Pods</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#101113;color:white;font-family:Arial,sans-serif}
+header{background:#191b1f;padding:22px 8%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #333}
+.logo{font-size:23px;font-weight:bold;letter-spacing:4px}
+.logo span{color:#999}
+nav a{color:white;text-decoration:none;margin-left:20px}
+.hero{text-align:center;padding:110px 20px;background:linear-gradient(135deg,#292d32,#090a0b)}
+.hero h1{font-size:55px;letter-spacing:8px;margin:0}
+.hero p{color:#bbb;font-size:17px}
+.btn{display:inline-block;margin-top:25px;background:#d0d0d0;color:#111;padding:13px 25px;text-decoration:none;border-radius:5px;font-weight:bold}
+section{padding:65px 8%;text-align:center}
+h2{letter-spacing:3px}
+.about{color:#aaa;max-width:650px;margin:auto;line-height:1.8}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;margin-top:35px}
+.card{background:#1b1d21;border:1px solid #333;border-radius:10px;padding:30px}
+.card h3{color:#ddd}
+.card p{color:#999}
+footer{background:#191b1f;text-align:center;padding:25px;color:#888}
+@media(max-width:600px){header{flex-direction:column;gap:15px}.hero h1{font-size:36px}nav a{margin:0 8px}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">ROYAL <span>PODS</span></div>
+<nav>
+<a href="#inicio">Início</a>
+<a href="#sobre">Sobre</a>
+<a href="#contato">Contato</a>
+</nav>
+</header>
+
+<main>
+<div class="hero" id="inicio">
+<h1>ROYAL PODS</h1>
+<p>TECNOLOGIA • ESTILO • INOVAÇÃO</p>
+<a class="btn" href="#sobre">CONHEÇA A MARCA</a>
+</div>
+
+<section id="sobre">
+<h2>SOBRE A ROYAL</h2>
+<p class="about">
+Uma marca com identidade moderna, visual minimalista
+e personalidade marcante. Conheça nossa proposta
+e acompanhe nossas novidades.
+</p>
+</section>
+
+<section>
+<h2>NOSSOS DESTAQUES</h2>
+<div class="cards">
+<div class="card">
+<h3>Tecnologia</h3>
+<p>Novidades e informações.</p>
+</div>
+<div class="card">
+<h3>Inovação</h3>
+<p>Uma identidade moderna.</p>
+</div>
+<div class="card">
+<h3>Qualidade</h3>
+<p>Compromisso com a marca.</p>
+</div>
+</div>
+</section>
+
+<section id="contato">
+<h2>CONTATO</h2>
+<p class="about">Entre em contato para conhecer a Royal Pods.</p>
+</section>
+</main>
+
+<footer>© 2026 ROYAL PODS — TODOS OS DIREITOS RESERVADOS</footer>
+</body>
+</html>
