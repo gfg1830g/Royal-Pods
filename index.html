@@ -12,17 +12,18 @@ header{background:#191b1f;padding:22px 8%;display:flex;justify-content:space-bet
 .logo{font-size:23px;font-weight:bold;letter-spacing:4px}
 .logo span{color:#999}
 nav a{color:white;text-decoration:none;margin-left:20px}
-.hero{text-align:center;padding:110px 20px;background:linear-gradient(135deg,#292d32,#090a0b)}
+.hero{text-align:center;padding:100px 20px;background:linear-gradient(135deg,#292d32,#090a0b)}
 .hero h1{font-size:55px;letter-spacing:8px;margin:0}
-.hero p{color:#bbb;font-size:17px}
-.btn{display:inline-block;margin-top:25px;background:#d0d0d0;color:#111;padding:13px 25px;text-decoration:none;border-radius:5px;font-weight:bold}
+.hero p{color:#bbb}
+.btn{display:inline-block;margin-top:20px;background:#d0d0d0;color:#111;padding:13px 25px;text-decoration:none;border-radius:5px;font-weight:bold}
 section{padding:65px 8%;text-align:center}
 h2{letter-spacing:3px}
 .about{color:#aaa;max-width:650px;margin:auto;line-height:1.8}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;margin-top:35px}
-.card{background:#1b1d21;border:1px solid #333;border-radius:10px;padding:30px}
+.card{background:#1b1d21;border:1px solid #333;border-radius:10px;padding:20px}
+.card img{width:100%;height:170px;object-fit:cover;border-radius:7px;background:#292d32}
 .card h3{color:#ddd}
-.card p{color:#999}
+.card p{color:#999;line-height:1.5}
 footer{background:#191b1f;text-align:center;padding:25px;color:#888}
 @media(max-width:600px){header{flex-direction:column;gap:15px}.hero h1{font-size:36px}nav a{margin:0 8px}}
 </style>
@@ -33,6 +34,7 @@ footer{background:#191b1f;text-align:center;padding:25px;color:#888}
 <nav>
 <a href="#inicio">Início</a>
 <a href="#sobre">Sobre</a>
+<a href="#produtos">Produtos</a>
 <a href="#contato">Contato</a>
 </nav>
 </header>
@@ -41,32 +43,32 @@ footer{background:#191b1f;text-align:center;padding:25px;color:#888}
 <div class="hero" id="inicio">
 <h1>ROYAL PODS</h1>
 <p>TECNOLOGIA • ESTILO • INOVAÇÃO</p>
-<a class="btn" href="#sobre">CONHEÇA A MARCA</a>
+<a class="btn" href="#produtos">CONHEÇA OS PRODUTOS</a>
 </div>
 
 <section id="sobre">
 <h2>SOBRE A ROYAL</h2>
-<p class="about">
-Uma marca com identidade moderna, visual minimalista
-e personalidade marcante. Conheça nossa proposta
-e acompanhe nossas novidades.
-</p>
+<p class="about">Uma marca com identidade moderna, visual minimalista e personalidade marcante. Conheça nossa proposta e acompanhe nossas novidades.</p>
 </section>
 
-<section>
-<h2>NOSSOS DESTAQUES</h2>
+<section id="produtos">
+<h2>NOSSOS PRODUTOS</h2>
+<p class="about">Conheça nossa seleção de eletrônicos e acessórios.</p>
 <div class="cards">
 <div class="card">
-<h3>Tecnologia</h3>
-<p>Novidades e informações.</p>
+<img src="https://placehold.co/600x400/292d32/ffffff?text=Produto+1" alt="Foto do produto 1">
+<h3>Produto 1</h3>
+<p>Adicione aqui a descrição do produto.</p>
 </div>
 <div class="card">
-<h3>Inovação</h3>
-<p>Uma identidade moderna.</p>
+<img src="https://placehold.co/600x400/292d32/ffffff?text=Produto+2" alt="Foto do produto 2">
+<h3>Produto 2</h3>
+<p>Adicione aqui a descrição do produto.</p>
 </div>
 <div class="card">
-<h3>Qualidade</h3>
-<p>Compromisso com a marca.</p>
+<img src="https://placehold.co/600x400/292d32/ffffff?text=Produto+3" alt="Foto do produto 3">
+<h3>Produto 3</h3>
+<p>Adicione aqui a descrição do produto.</p>
 </div>
 </div>
 </section>
